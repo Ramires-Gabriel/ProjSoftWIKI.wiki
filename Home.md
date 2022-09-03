@@ -1,3 +1,0 @@
-ProjSoftWIKI wiki
-
-Escrevam aqui.

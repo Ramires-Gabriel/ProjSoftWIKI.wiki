@@ -4,6 +4,6 @@ Membros do Grupo:
 -Gabriel Ramires
 
 -Mateus Fernandes Castanharo
- 
+Aluno de Ciência da Computação na Universidade Presbiteriana Mackenzie cursando o quarto semestre, iniciando cursos complementares em Java, segurança digital. Inglês avançado, japonês e alemão básico.
 
 -Victor Hugo Antonio Couto

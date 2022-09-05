@@ -11,4 +11,4 @@ Estudante de Ciência da Computação, com conhecimentos em python, c e c++. Bol
 
 -Victor Hugo Antonio Couto
 
-Graduando em Ciência da Computação pela Universidade Presbiteriana Mackenzie, UPM. Interessa-se pela ciência dos dados, Internert das Coisas (IoT) e Astronomia.
+Graduando em Ciência da Computação pela Universidade Presbiteriana Mackenzie, UPM. Interessa-se pela ciência dos dados, Internet das Coisas (IoT) e Astronomia.

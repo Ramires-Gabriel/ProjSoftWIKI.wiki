@@ -1,6 +1,7 @@
 Neste projeto o tema será referente ao sistema de entregas de uma pizzaria, detalhando os processos desde a saída do pedido até a chegada dele ao seu destino.
 
 Membros do Grupo:
+
 -Gabriel Ramires
 
 Estudante de Ciência da Computação, com conhecimentos em python, c e c++. Bolsista pelo ISMART tanto no ensino fundamental quanto no ensino médio e atualmente bolsista na universidade. Possui inglês fluente.

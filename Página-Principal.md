@@ -8,3 +8,5 @@ Membros do Grupo:
  Aluno de Ciência da Computação na Universidade Presbiteriana Mackenzie cursando o quarto semestre, iniciando cursos complementares em Java, segurança digital. Inglês avançado, japonês e alemão básico.
 
 -Victor Hugo Antonio Couto
+
+Graduando em Ciência da Computação pela Universidade Presbiteriana Mackenzie, UPM. Interessa-se pela ciência dos dados, Internert das Coisas (IoT) e Astronomia.

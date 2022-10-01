@@ -5,13 +5,14 @@ Neste documento é apresentado a especificação de caso de uso para o processo 
 
 Sistema de Entrega
 
-Especificação de Requisitos de Software –
-Afiliação de Entregadores
+Especificação de Requisitos de Software – Afiliação de Entregadores
 
 Versão 2.0
 
-   Data    Versão          Descrição                 Autor
-30/09/22     2.0    Especificação do Cenário      Victor Hugo
+Data - 30/09/22
+Versão - 2.0
+Descrição - Especificação do Cenário
+Autor - Victor Hugo Antonio Couto
 
 
 Especificação de Requisitos de Software
@@ -20,7 +21,7 @@ Objetivo do Documento
 
 Este documento identifica e descreve os requisitos do projeto do Sistema de Entrega, descrevendo a especificação de cenário Solicitar Afiliação ao Sistema. Sendo apresentadas restrições do projeto, descrição do comportamento do sistema, e fluxo principal e alternativos.
 
-Definições, Acrônimos e Abreviações
+Definições, Acrônimos e Abreviações:
 RN  –  Regras de Negócio
 CPF – Cadastro de Pessoa Física
 

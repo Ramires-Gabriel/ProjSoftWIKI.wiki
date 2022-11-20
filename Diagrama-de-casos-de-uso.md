@@ -2,5 +2,5 @@
 Diagrama de Casos de Uso
 
 
+![CasoUso](https://user-images.githubusercontent.com/112513600/202887107-be57d28d-e52d-46a6-b150-ae6ed94ab5c3.PNG)
 
-![HMS](https://user-images.githubusercontent.com/112513600/193379847-2ab0e353-9c8a-4bdf-ad45-6146e6fb1397.png)

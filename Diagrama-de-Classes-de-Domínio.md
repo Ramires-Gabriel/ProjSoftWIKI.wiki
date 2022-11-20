@@ -1,2 +1,3 @@
 Nesta página tem-se o diagrama de Classes de Domínio.
-![image](https://user-images.githubusercontent.com/106489568/191394078-2b9ae59b-a1ea-4f79-8302-24c3469a06f8.png)
+
+![DiagramaClasses](https://user-images.githubusercontent.com/112513600/202887059-a09b8c34-e7ef-40d7-b7ff-4b7c8ddd95a4.PNG)

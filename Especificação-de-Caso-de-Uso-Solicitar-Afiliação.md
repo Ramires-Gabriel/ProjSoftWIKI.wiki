@@ -30,7 +30,7 @@ SMS - Short Message Service
 
 Especificação do Cenário – Solicitar Afiliação ao Sistema
 
-![HMS70](https://user-images.githubusercontent.com/112513600/203688199-38571895-f155-4d2f-8781-56171009ee39.PNG)
+![HMS70](https://user-images.githubusercontent.com/112513600/203688570-a1b4e42a-5676-4815-ad2e-66e6bd01ed53.PNG)
 
 
 Fluxo Principal:

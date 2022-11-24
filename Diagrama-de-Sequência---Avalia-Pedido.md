@@ -1,2 +1,2 @@
 Redigido e editado por Gabriel Ramires TIA:42080681
-![image](https://user-images.githubusercontent.com/106489568/200982172-bbfdb3bc-9cb6-4965-a112-3a56b2632e03.png)
+![image](https://user-images.githubusercontent.com/106489568/203673722-bf7dac77-8188-4f71-a95a-86dc46e61239.png)

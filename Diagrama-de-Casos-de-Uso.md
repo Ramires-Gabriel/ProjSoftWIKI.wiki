@@ -1,6 +1,6 @@
 
 Diagrama de Casos de Uso
 
+![HMS79](https://user-images.githubusercontent.com/112513600/203697593-b5f5681f-8613-425f-8b3f-b3c0c1021015.PNG)
 
-![CasoUso](https://user-images.githubusercontent.com/112513600/202887107-be57d28d-e52d-46a6-b150-ae6ed94ab5c3.PNG)
 

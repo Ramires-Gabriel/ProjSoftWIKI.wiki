@@ -4,7 +4,7 @@ Membros do Grupo:
 
 -Gabriel Ramires
 
-Estudante de Ciência da Computação, com conhecimentos em python, c e c++. Bolsista pelo ISMART tanto no ensino fundamental quanto no ensino médio e atualmente bolsista na universidade. Possui inglês fluente.
+Estudante de Ciência da Computação, com conhecimentos em python, c e c++.
 
 -Mateus Fernandes Castanharo
 
